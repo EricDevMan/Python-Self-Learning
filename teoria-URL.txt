@@ -1,0 +1,20 @@
+URL = Uniform Resource Locator
+
+Example: http://incubadora.com.mx/docs/index.html
+
+Partes de un URL
+
+1. scheme: http:// - Es el protocolo con el que se accede al recurso
+2. Internet address o Base Url: incubadora.com.mx - Es la direccion del contenido atrvez del internet
+3. route: /docs/index.html - Es la ubicacion del archivo del archivo dentro del servidor
+
+HTTP METHODS     ---        DESCRIPTION
+    GET         Recuperar informacion o contenido del servidor
+    POST        Enviar informacion al servidor
+    PUT         Actualizar informacion que ya esta en el servidor
+    DELETE      Borra informacion del servidor
+
+Web Quering: Envia informacion al servidor sobre una consulta
+Example: http://incubadora.com.mx/docs/index.html?name=USERNAME&id=USERID
+
+1. Toda consulta empieza con: "?"
